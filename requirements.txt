@@ -1,0 +1,6 @@
+google-genai
+psycopg[binary]
+sqlglot
+python-dotenv
+fastapi
+uvicorn
